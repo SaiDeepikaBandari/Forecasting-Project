@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_prewhitening_sh",
+  "source_file": "SAS Files/Prewhitening_SH_Precipitation.sas",
+  "source_blob_sha": "b0b6c36d37773bd657ed5f34fb36a86a46ee0b68",
+  "source_commit": "035d1638f3c3950e443987b83158772586620885",
+  "notes": "Original two-stage PROC ARIMA: first models SpecificHumidity alone (prewhitening), then models log_Precipitation crosscorrelated against SpecificHumidity. PROC ARIMA logic and options unmodified. Same WORK-backed stsm substitution as t001, plus the repo's own log transform applied inline so the bundle is self-contained (the repo runs Log_Transformation.sas as a separate pipeline step first). Representative of the repo's three near-identical prewhitening scripts (SH/RH/Temp); one is shipped per the diversity rule."
+}

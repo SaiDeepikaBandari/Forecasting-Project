@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:47:00Z",
+  "_captured_run_id": "r_4f8a2aa89d954f8a9270967409e5d3e8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote stsm.forecasting_finalproject (60 rows, 5 columns).",
+    "NOTE: Output dataset outliers has 1 observations and 3 variables.",
+    "NOTE: PROC PRINT completed: 1 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

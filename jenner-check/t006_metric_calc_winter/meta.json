@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_metric_calc_winter",
+  "source_file": "SAS Files/METRIC_CALC_WINTER.sas",
+  "source_blob_sha": "4648f2969db959c0a347ca8fb369c6c5c4a7f2cf",
+  "source_commit": "035d1638f3c3950e443987b83158772586620885",
+  "notes": "Original script computes RMSE/MAE/MAPE from work.outown, which the repo's InverseLog.sas produces from an ARIMAX forecast. Metric-calculation logic (sqe/ae/ape, PROC MEANS, rmse) is unmodified. Mocked work.outown with 12 months of forecast-vs-actual pairs on the same scale as the repo's own Precipitation series, since the real outown is generated further upstream in the modeling pipeline than this bundle covers standalone."
+}

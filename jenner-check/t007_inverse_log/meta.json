@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_inverse_log",
+  "source_file": "SAS Files/InverseLog.sas",
+  "source_blob_sha": "000039411ac15710d3bae4ad43c2429eb4edb823",
+  "source_commit": "035d1638f3c3950e443987b83158772586620885",
+  "notes": "Original data step reverses the repo's log(Precipitation+1) transform on an ARIMAX forecast via EXP(). Logic unmodified. Mocked work.OUT_ARIMAX_FORECAST with 12 months of log-scale forecast/actual pairs in the range the repo's own transformed Precipitation series takes, since the real dataset is produced further upstream by the ARIMAX model (t004). Added a PROC PRINT so the inverse-transform result is observable."
+}

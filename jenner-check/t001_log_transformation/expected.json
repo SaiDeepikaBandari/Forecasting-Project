@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T15:45:00Z",
+  "_captured_run_id": "r_e8d8c5ef22394d6a998a9721c52aa067",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote stsm.forecasting_finalproject (60 rows, 5 columns).",
+    "NOTE: Wrote stsm.forecasting_finalproject (60 rows, 6 columns).",
+    "NOTE: PROC PRINT completed: 12 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
