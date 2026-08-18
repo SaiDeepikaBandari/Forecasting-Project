@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library STSM assigned path=/tmp/work/r_4f8a2aa89d954f8a9270967409e5d3e8/work/0cb59aee-9039-4301-8122-d753ca9e5f98.
+NOTE: DATA stsm.forecasting_finalproject
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: Read 60 rows from DATALINES.
+NOTE: Wrote stsm.forecasting_finalproject (60 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC UNIVARIATE
+NOTE: Output dataset outliers has 1 observations and 3 variables.
+NOTE: PROC PRINT data=outliers
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

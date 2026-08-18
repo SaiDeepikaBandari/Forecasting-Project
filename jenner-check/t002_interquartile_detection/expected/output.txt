@@ -1,0 +1,60 @@
+                                                The UNIVARIATE Procedure
+                                                Variable:  Precipitation
+
+                                                        Moments
+
+N                                 60    Sum Weights                       60
+Mean                      157.593833    Sum Observations         9455.630000
+Std Deviation             246.156286    Variance                60592.917363
+Skewness                    1.585892    Kurtosis                    1.540184
+Uncorrected SS        5065131.102700    Corrected SS          3574982.124418
+Coeff Variation           156.196649    Std Error Mean             31.778640
+
+           Basic Statistical Measures            
+
+Location              Variability                
+--------  ----------  -------------  ------------
+Mean      157.593833  Std Deviation    246.156286
+Median      8.520000  Variance       60592.917363
+Mode        0.000000  Range            949.590000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%            0.000000
+10%           0.010000
+25% Q1        0.110000
+50% Median    8.520000
+75% Q3      252.140000
+90%         583.320000
+95%         686.680000
+99%         949.590000
+100% Max    949.590000
+
+          Extreme Observations          
+
+      Lowest              Highest
+   Value       Obs       Value       Obs
+--------  --------  ----------  --------
+0.000000         1  622.310000        19
+0.000000        13  663.260000        55
+0.000000        14  710.100000        42
+0.000000        24  820.450000         7
+0.000000        51  949.590000        56
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.959112    Pr > |t|    <.0001
+                                    Sign           M      27.5    Pr >= |M|   <.0001
+                                    Signed Rank    S       770    Pr >= |S|   <.0001
+
+
+  Obs  P_25  P_50    P_75
+-----  ----  ----  ------
+    1  0.11  8.52  252.14

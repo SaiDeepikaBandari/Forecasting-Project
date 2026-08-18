@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_log_transformation",
+  "source_file": "SAS Files/Log_Transformation.sas",
+  "source_blob_sha": "66324b48de16d44a8af810d9efc451b90578b9fc",
+  "source_commit": "035d1638f3c3950e443987b83158772586620885",
+  "notes": "Original data step log-transforms Precipitation from stsm.forecasting_finalproject. Substituted a WORK-backed stsm libname and loaded a 60-month sample of the repo's own Rainfall_data.csv (NASA POWER monthly climate data, public) inline via datalines in place of the author's local STSM libname. Added a small PROC PRINT so the transformation is observable; the data step itself is unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_outlier_detection",
+  "source_file": "SAS Files/OutlierDetection.sas",
+  "source_blob_sha": "5736d474a2d87fdd80c328d46d4a5206b765458c",
+  "source_commit": "035d1638f3c3950e443987b83158772586620885",
+  "notes": "Original data step flags Precipitation values outside the author's quantile-derived bounds. Logic is byte-for-byte unmodified. Same WORK-backed stsm substitution as t001/t002. Added a PROC FREQ tabulation of the outlier flag so the result is observable."
+}

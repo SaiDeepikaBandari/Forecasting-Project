@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_interquartile_detection",
+  "source_file": "SAS Files/InterQuartile_Detection.sas",
+  "source_blob_sha": "33b7a1d9af2410b5023df5e80a7ddfecd9375fef",
+  "source_commit": "035d1638f3c3950e443987b83158772586620885",
+  "notes": "Original PROC UNIVARIATE computes quartiles for Precipitation from stsm.forecasting_finalproject. Same WORK-backed stsm substitution as t001, loaded from the repo's own Rainfall_data.csv sample. Added a PROC PRINT of the output dataset so the quartile results are visible; the UNIVARIATE step itself is unmodified."
+}
